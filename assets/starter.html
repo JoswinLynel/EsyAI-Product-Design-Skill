@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EsyProduct</title>
+<link rel="stylesheet" href="esyai.css">
+</head>
+<body>
+<!-- Starting point for a new EsyAI app. Replace EsyProduct, the words, the numbers and the shape of the bars.
+     "Home" is the usual first page; "Components" shows every piece of the kit. Remove that page from a real product. -->
+<svg class="sr-only" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="esy-icon-light" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse">
+    <stop offset="0" style="stop-color:var(--esy-icon-top)"/><stop offset=".5" style="stop-color:var(--esy-icon-mid)"/><stop offset="1" style="stop-color:var(--esy-icon-bottom)"/></linearGradient>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></symbol>
+  <symbol id="i-parts" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4v.3M12 16.5v.01"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5l9 16H3z"/><path d="M12 10v4M12 17v.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+</defs></svg>
+
+<div class="shell">
+  <aside class="side">
+    <div class="side-top">
+      <span class="wordmark side-label">EsyProduct.</span>
+      <button class="side-toggle" aria-label="Hide the sidebar" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="#i-sidebar"/></svg></button>
+    </div>
+    <nav class="side-nav" aria-label="Sections">
+      <button data-page="home" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span class="side-label">Home</span></button>
+      <button data-page="parts"><svg class="icon" aria-hidden="true"><use href="#i-parts"/></svg><span class="side-label">Components</span></button>
+      <span class="side-gap"></span>
+      <button><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg><span class="side-label">Help &amp; contact</span></button>
+      <button><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span class="side-label">Settings</span></button>
+    </nav>
+    <div><span class="status good"><span class="side-label">Ready</span></span></div>
+  </aside>
+
+  <main class="shell-main">
+    <div class="page" id="home">
+      <header class="page-head"><h1 class="page-title">Welcome back, Alex</h1><span class="page-note">Friday 11 December</span></header>
+      <div class="stack">
+        <div class="stage-row">
+          <section class="stage" aria-label="About this page">
+            <div class="stage-text">
+              <h2 class="stage-title">One sentence, what it does.</h2>
+              <p>The first thing to do, in plain words, with its key: <kbd>Ctrl+N</kbd>. Then the promise that matters most.</p>
+              <div class="stage-actions"><button class="stage-btn">First action</button></div>
+            </div>
+            <canvas class="stage-bars" aria-hidden="true"></canvas>
+          </section>
+          <section class="card stack" aria-label="Your numbers">
+            <div><p><b class="stat-number">1,284</b> <span class="small">in total</span></p><div class="mini-bars" aria-hidden="true"><i style="--value:30%"></i><i style="--value:55%"></i><i style="--value:40%"></i><i style="--value:70%"></i><i style="--value:62%"></i><i style="--value:20%"></i><i style="--value:85%"></i><i style="--value:50%"></i><i style="--value:74%"></i><i style="--value:100%"></i></div></div>
+            <div class="stack" style="gap:8px"><p><b class="stat-number">18</b> <span class="small">this week, of 24</span></p><span class="meter" aria-hidden="true"><i style="--value:75%"></i></span></div>
+          </section>
+        </div>
+        <section>
+          <p class="rows-label">Today</p>
+          <ul class="rows">
+            <li><span class="rows-meta">14:05</span><span class="rows-main">The thing itself comes first, in the largest text of the row</span><span class="rows-meta">Detail</span></li>
+            <li><span class="rows-meta">09:32</span><span class="rows-main">A second one, so you can see the line between them</span><span class="rows-meta">Detail</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="page" id="parts" hidden>
+      <header class="page-head"><h1 class="page-title">Components</h1><span class="page-note">Every piece of the kit</span>
+        <span class="page-tools"><button class="btn">Export</button><button class="btn danger" id="ask">Delete all</button></span></header>
+      <div class="stack">
+        <div class="banner"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p>Something to know. The colour stays in the icon.</p><button class="btn">Action</button></div>
+        <div class="banner careful"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p>Something to be careful about, and what to do next.</p></div>
+        <section class="stats" aria-label="Numbers">
+          <div><b class="stat-number">1,284</b><span class="stat-label">Counted things</span><span class="small">since 14 Aug</span></div>
+          <div><b class="stat-number">75%</b><span class="meter" aria-hidden="true"><i style="--value:75%"></i></span><span class="stat-label">Part of a whole</span></div>
+          <div><b class="stat-number">2 h 10 min</b><span class="stat-label">Time saved</span><span class="small">this month</span></div>
+        </section>
+        <section class="card">
+          <div class="card-head"><div><h2>Things per day</h2><p class="small">62 in 10 days</p></div>
+            <div class="seg" role="group" aria-label="Range"><button aria-pressed="true">10 days</button><button aria-pressed="false">30 days</button></div></div>
+          <div class="chart" role="img" aria-label="Things per day, 10 days, most today"><i style="--value:30%"></i><i style="--value:55%"></i><i style="--value:42%"></i><i style="--value:70%"></i><i style="--value:62%"></i><i style="--value:8%"></i><i style="--value:5%"></i><i style="--value:74%"></i><i style="--value:50%"></i><i class="now" style="--value:92%"></i></div>
+          <div class="chart-axis"><span>2 Dec</span><span>Today</span></div>
+        </section>
+        <section class="card">
+          <h2>Settings rows</h2>
+          <div class="switch-row"><span>On<span class="small">What it does, in one line</span></span><button class="switch" role="switch" aria-checked="true" aria-label="On"></button></div>
+          <div class="switch-row"><span>Off<span class="small">What it does, in one line</span></span><button class="switch" role="switch" aria-checked="false" aria-label="Off"></button></div>
+          <div class="switch-row"><span>Volume</span><input class="slider" type="range" value="60" style="--fill:60%;max-width:240px" aria-label="Volume"></div>
+        </section>
+        <section class="card stack">
+          <h2>Form</h2>
+          <label class="field"><span>Name</span><input class="input" placeholder="Choose or type a name"></label>
+          <label class="field"><span>Kind</span><select class="input"><option>First</option><option>Second</option></select></label>
+          <div class="row"><button class="btn primary">Save</button><button class="btn">Cancel</button><button class="btn" disabled>Not yet</button><button class="icon-btn" aria-label="Search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button></div>
+        </section>
+        <div class="row"><button class="chip" aria-pressed="true">Chosen</button><button class="chip" aria-pressed="false">Filter</button><span class="status good">Ready</span><span class="status careful">Limited</span><span class="status bad">Failed</span><span class="status plain good">In a table</span></div>
+        <section class="card"><div class="empty"><span class="well"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span><p class="empty-title">Nothing here yet</p><p class="small">What will appear here, and how to get the first one.</p><button class="btn primary">Add the first one</button></div></section>
+      </div>
+    </div>
+  </main>
+</div>
+
+<dialog class="dialog" id="confirm" aria-labelledby="confirm-title">
+  <h2 id="confirm-title">Delete all 12 things?</h2>
+  <p class="small">This can’t be undone.</p>
+  <form method="dialog" class="dialog-actions"><button class="btn" autofocus>Cancel</button><button class="btn danger-fill">Delete all</button></form>
+</dialog>
+
+<script src="bars.js"></script>
+<script>
+const $ = (s) => document.querySelector(s), all = (s) => document.querySelectorAll(s);
+// A placeholder shape: steps rising towards today. Give the product its own.
+esyBars($(".stage-bars"), { align: "bottom", max: 14, bar: 8, gap: 6, fade: false, heights: (n, t) => Array.from({ length: n }, (_, i) => 0.18 + 0.7 * (i / n) + 0.06 * Math.sin(t * 1.2 + i)) });
+all("[data-page]").forEach((b) => b.onclick = () => {
+  all("[data-page]").forEach((x) => { x.toggleAttribute("aria-current", x === b); $("#" + x.dataset.page).hidden = x !== b; });
+  b.setAttribute("aria-current", "page"); $(".shell-main").scrollTo(0, 0);
+});
+$(".side-toggle").onclick = (e) => {
+  const small = $(".shell").classList.toggle("icons"), b = e.currentTarget;
+  b.setAttribute("aria-expanded", !small); b.setAttribute("aria-label", small ? "Show the sidebar" : "Hide the sidebar");
+};
+all(".switch").forEach((b) => b.onclick = () => b.setAttribute("aria-checked", b.getAttribute("aria-checked") !== "true"));
+all(".seg button, .chip").forEach((b) => b.onclick = () => {
+  if (b.classList.contains("chip")) return b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true");
+  b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+});
+all(".slider").forEach((s) => s.oninput = () => s.style.setProperty("--fill", s.value + "%"));
+$("#ask").onclick = () => $("#confirm").showModal();
+</script>
+</body>
+</html>
